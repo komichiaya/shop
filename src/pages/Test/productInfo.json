@@ -1,0 +1,39 @@
+[
+  {
+    "id": 1,
+    "productName": "Bose QuietComfort 35 II - Noise-Cancelling Headphones, Black",
+    "productImage": "headphones_bose_black",
+    "quantity": 1,
+    "unitPrice": 298.00,
+    "stock": 10,
+    "subtotal": 298.00
+  },
+  {
+    "id": 2,
+    "productName": "The Hitchhiker's Guide to the Headphones - Paperback",
+    "productImage": "book_hitchhiker",
+    "quantity": 2,
+    "stock": 10,
+    "unitPrice": 299.00,
+    "subtotal": 598.00
+  },
+  {
+    "id": 3,
+    "productName": "QuietComfort 35 II - Accessories",
+    "productImage": "headphones_accessories",
+    "stock": 1,
+    "quantity": 1,
+    "unitPrice": 299.00,
+    "subtotal": 299.00
+  },
+  {
+    "id": 4,
+    "productName": "Wireless Charging Pad - 15W Fast Charge",
+    "productImage": "charging_pad",
+    "quantity": 3,
+    "unitPrice": 45.50,
+    "stock": 10,
+
+    "subtotal": 136.50
+  }
+]
